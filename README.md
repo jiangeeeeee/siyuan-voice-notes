@@ -1,24 +1,87 @@
-# 🎙️ 思源语音 · Voice Notes（Full 版）
+# 🎙️ SiYuan Voice Notes Full
 
-在思源里录下一场会议，结束后就能边看逐字稿边听原话。Full 自带本地识别模型。Silero VAD 先找出有人说话的时段，SenseVoiceSmall INT8 再把这些片段转成文字。识别在本机完成，音频和逐字稿无需上传云端。
+Someone promised a first draft on Friday. To check the wording while writing the minutes, open the recording in SiYuan and start transcription. Search for “first draft” as soon as the passage appears, replay the exchange, and correct the name while the rest of the meeting is still being transcribed.
 
-## 哪一句没听清，就重转那几秒
+## Record and proofread
 
-按住 Ctrl（Mac 用 Command）在波形上拖选一句话，点「转写所选片段」。回听这几秒，把新识别的文字和原句对照，确认后再写回。其余逐字稿可以接着用。
+Start a recording from the document’s waveform menu or import an audio file. Meeting capture can include the microphone, system audio, or both, depending on the device. Rounded bars show the last few seconds of incoming sound. When you reopen a recording, the player draws the waveform automatically. Click anywhere on it to listen.
 
-![在波形上选中一句话，回听并核对局部转写结果](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@18cf96f9963a22b0d39b5d4dbb461f2218472301/docs/demos/select-transcription.gif)
+Full includes SenseVoiceSmall INT8. It reads up to 16 seconds at a time, uses Silero VAD to find speech, and saves captions as each window finishes. To retry a sentence, hold Ctrl (⌘ on macOS), drag across it, and choose the selected-passage transcription command. The new captions appear in the list. Text outside the interval stays in place. The transcript tools under **More** can undo the replacement.
 
-- **区分发言人。** 识别后，不同颜色标出每个人开口的时段。把“发言人 A”改成同事的姓名，这条录音里归到同一人的发言都会显示新名字。
-- **用第二个模型复核。** 在 Windows x64 桌面端另装完整扩展包后，可以让 Qwen3-ASR-0.6B 再听同一段原音。一次可选最多五分钟，逐句对照两份候选，自己决定采用哪种写法。
-- **🔗 从笔记回到原话。** 录音或回听时可以加时间标签。用 Pro 把一段原音关联到会议纪要里的一句话，日后点正文就能从对应位置回听。
+For a recording in Mandarin, Cantonese or English, you can install Paraformer Trilingual INT8 and select it in the transcription language settings. Both recognizers run locally. The extended Windows x64 package also offers Qwen3-ASR as a second opinion on a difficult passage. See the [installation guide](INSTALL.md) for the optional models.
 
-## Full、Lite 与 Pro 怎么选
+## Recognize a returning speaker
 
-需要离线转写、局部重转或按声音自动分人，选 Full。只想录音、导入字幕和回听，选不含识别模型的 [Lite 版](https://github.com/jiangeeeeee/siyuan-voice-notes-lite)。两版使用兼容的语音数据，同一设备上启用其中一版即可。
+Choose speaker identification to start analysis. ERes2Net extracts a voiceprint, a numerical description of a voice, from short passages and compares them across the recording. Names appear above the waveform as results arrive. A pause between turns by the same person leaves a single label. Rename a speaker throughout the recording or correct an individual turn.
 
-- **Free** 可录音、回听、离线转写、局部重转，自动区分发言人、改名、加时间标签和导出逐字稿。
-- **Pro** 可把正文和选定时间段建立双链，按专业词库预览并批量纠错，还能保留或删除多个音频片段，听过拼接处再确认裁剪。
+Choose a clean passage with one speaker, then open **More → Speakers → Save voiceprint**. Listen to the sample and save it under the person’s name. Identification in later recordings checks saved samples first. You can add another example or remove a poor one.
 
-**💡 第一次同步前**，先启用 Full，在「版本与模型」检查模型同步排除。排除规则为 `/plugins/siyuan-voice-notes/offline/**`。另一台设备需单独安装模型，录音、逐字稿和笔记仍可随思源同步。
+## Find, cut and cite a passage
 
-适用于思源 3.8.9 及以上。[下载 Full 安装包](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/latest/download/package.zip) · [Windows 扩展安装与版本切换](https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/INSTALL.md)
+- **Find a quote.** Type two characters to preview matches in captions and annotations. The time and speaker appear beside each match. Click to seek and highlight the caption. Narrow the search to one speaker or enter a start and end time in hours, minutes and seconds.
+- **Cut a passage.** Ctrl-drag (⌘-drag on macOS) on the waveform or select a timed caption, then delete the selected audio. The remaining audio is joined. Later captions, speaker turns and markers move with it. Press Ctrl+Z or ⌘Z in the player to restore the original audio and annotations. The deletion history lasts for the current plugin session.
+- **Cite the original audio.** With Pro, place the caret in your note, select an audio interval, and insert a block reference. The reference targets the saved recording block and carries the playback interval. It still works after reopening the note. If the editor has no caret, the reference goes directly below the recording.
+
+## Editions and permissions
+
+| Feature | Lite Free | Full Free |
+| --- | --- | --- |
+| Record, import audio and subtitles, edit captions, rename speakers, mark and export | Yes | Yes |
+| Two-character search previews, speaker or time filters, cut and undo | Yes | Yes |
+| Proofread during transcription, retry a selection, optional trilingual Paraformer | — | Yes |
+| ERes2Net speaker identification and voiceprint matching across recordings | — | Yes |
+
+Pro adds audio block references, synchronized notes, vocabulary-based batch corrections, and multi-range trimming with a splice preview to either edition. Enable one edition per workspace.
+
+Requires SiYuan 3.8.9 or later. [Download Full 0.9.2](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.2/package.zip) · [Lite](https://github.com/jiangeeeeee/siyuan-voice-notes-lite) · [Installation and switching editions](INSTALL.md)
+
+Before the first sync, check the model exclusion in the version and model settings. Install models on each device. SiYuan can still sync your recordings and notes.
+
+## Demos
+
+These clips were recorded with earlier versions of the player.
+
+![Select a sentence on the waveform](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@18cf96f9963a22b0d39b5d4dbb461f2218472301/docs/demos/select-transcription.gif)
+
+<details>
+<summary>More demonstrations</summary>
+
+[The same operation in an earlier release](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@4d6c2ad7d9c156b324e990d0c7aa7b4c80b08d82/docs/demos/select-transcription.gif)
+
+![Zoom in on the timeline](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@4d6c2ad7d9c156b324e990d0c7aa7b4c80b08d82/docs/demos/zoom.gif)
+
+![Capture meeting audio](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.9.0/docs/demos/meeting-full.gif)
+
+![Open the recorder](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/record.gif)
+
+![Import audio with subtitles](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/import.gif)
+
+![Open the recording menu](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/menu.gif)
+
+![Mark a moment](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/mark.gif)
+
+![Preview a cut](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/trim.gif)
+
+![Take notes in time with the recording](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/sync.gif)
+
+![Reference audio in a note](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/link.gif)
+
+![Edit a caption](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/edit.gif)
+
+![Annotate a passage](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/annotate.gif)
+
+![Correct a speaker label](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/speaker.gif)
+
+![Review vocabulary replacements](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/vocab.gif)
+
+![Transcribe a passage](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/recognize.gif)
+
+![Identify speakers](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/people.gif)
+
+![Compare two transcriptions](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/dual-review.gif)
+
+![Export the transcript](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/export.gif)
+
+![Back up recording metadata](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/backup.gif)
+
+</details>
