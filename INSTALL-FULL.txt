@@ -1,3 +1,1 @@
-思源语音 Full 0.9.2
-
-集市与常规安装请下载 package.zip。Windows x64 双模型复核可下载本版 full-windows.zip.001 和 full-windows.zip.002，按编号合并后解压。附件校验值见 SHA256SUMS.txt，安装步骤见 INSTALL.md。
+先安装 package.zip。Windows x64 需要双模型复核时，再将 windows-x64-models.zip 内的 offline 文件夹合并到同一插件的 offline 目录，保留原文件。详细步骤见 INSTALL.md。

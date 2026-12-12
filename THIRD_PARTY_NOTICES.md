@@ -6,6 +6,8 @@ Lite contains business JavaScript/CSS, documentation and the bundled noble crypt
 
 Full additionally redistributes the existing sherpa-onnx/SenseVoiceSmall INT8/Silero VAD and speaker-analysis resources. Their notices are retained in `offline/licenses/`, including the separate **FunASR Model License 1.1**. Do not assume that every model is licensed under the source code's Apache license. The original model inventory is `offline/models.json`.
 
+Full runs the existing pyannote segmentation and 3D-Speaker ERes2Net ONNX weights via the single-threaded WASM backend of Microsoft ONNX Runtime Web 1.24.3. The bundled module and WASM binary are unmodified npm distribution artifacts. See [ONNX Runtime](https://github.com/microsoft/onnxruntime/tree/v1.24.3), `offline/licenses/ONNXRUNTIME-LICENSE.txt` and `offline/licenses/ONNXRUNTIME-NOTICES.txt`.
+
 The second independent ASR is **Qwen3-ASR-0.6B**, revision `5eb144179a02acc5e5ba31e748d22b0cf3e303b0`, from <https://huggingface.co/Qwen/Qwen3-ASR-0.6B>. Its Apache-2.0 text is `offline/licenses/QWEN3-ASR-LICENSE.txt`; per-file provenance and hashes are in `offline/qwen-model/provenance.json`. The upstream inference implementation is <https://github.com/QwenLM/Qwen3-ASR>.
 
 The Windows x64 Full runtime contains CPython 3.12.10, qwen-asr 0.0.6, CPU PyTorch 2.6.0 and pinned transitive packages. `offline/runtime-manifest.json` inventories every shipped file, package version and discovered license paths. The embedded Python LICENSE and package `.dist-info` license/NOTICE files remain in the runtime. This distribution retains upstream package contents rather than stripping their notices. `scripts/requirements-runtime.txt` records versions; the Full archive contains the actual runtime and does not require pip at installation time.
@@ -72,3 +74,32 @@ THE SOFTWARE.
 ## Mediabunny 1.66.0
 
 Audio clip reading and writing uses the unmodified Mediabunny library, distributed under the Mozilla Public License 2.0. [Corresponding source](https://github.com/Vanilagy/mediabunny/tree/v1.66.0) · [License](https://www.mozilla.org/MPL/2.0/).
+
+## Optional offline Paraformer Trilingual INT8
+
+The optional extension uses the offline ONNX conversion of the Mandarin, Cantonese and English model by dengcunqin. The packager reuses the existing sherpa-onnx 1.12.20 WASM runtime and Silero VAD. Model provenance and the pinned revision are recorded in `offline/models.json`. [ONNX model repository](https://huggingface.co/csukuangfj/sherpa-onnx-paraformer-trilingual-zh-cantonese-en) · [Upstream offline model documentation](https://k2-fsa.github.io/sherpa/onnx/pretrained_models/offline-paraformer/paraformer-models.html).
+
+
+## fflate
+
+MIT License
+
+Copyright (c) 2026 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,87 +1,134 @@
-# 🎙️ SiYuan Voice Notes Full
+# 🎙️ 思源语音 Full
 
-Someone promised a first draft on Friday. To check the wording while writing the minutes, open the recording in SiYuan and start transcription. Search for “first draft” as soon as the passage appears, replay the exchange, and correct the name while the rest of the meeting is still being transcribed.
+回听一节课，明明第 8 秒已经换成了老师接话，字幕上却还写着同学的名字。点一下两人交接的位置，选对名字，接着往下听。
 
-## Record and proofread
+**v0.9.3** · 思源 3.8.9 或以上 · [下载 Full 安装包](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.3/package.zip) · [安装与版本切换](https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/INSTALL.md) · [查看 Lite](https://github.com/jiangeeeeee/siyuan-voice-notes-lite)
 
-Start a recording from the document’s waveform menu or import an audio file. Meeting capture can include the microphone, system audio, or both, depending on the device. Rounded bars show the last few seconds of incoming sound. When you reopen a recording, the player draws the waveform automatically. Click anywhere on it to listen.
+Full 自带本地转写和发言人识别模型。已有字幕、只想录音和回听，可以选 Lite。同一工作空间只启用一个版本。
 
-Full includes SenseVoiceSmall INT8. It reads up to 16 seconds at a time, uses Silero VAD to find speech, and saves captions as each window finishes. To retry a sentence, hold Ctrl (⌘ on macOS), drag across it, and choose the selected-passage transcription command. The new captions appear in the list. Text outside the interval stays in place. The transcript tools under **More** can undo the replacement.
+## 🌟 本版新增
 
-For a recording in Mandarin, Cantonese or English, you can install Paraformer Trilingual INT8 and select it in the transcription language settings. Both recognizers run locally. The extended Windows x64 package also offers Qwen3-ASR as a second opinion on a difficult passage. See the [installation guide](INSTALL.md) for the optional models.
+第一次用，可以先点顶部声波图标里的「导入音频」。导入一段对话，在语音块上点「语音转文字」和「识别发言人」。下面的动图用同一堂课演示，第 8 秒开始，老师接过了同学的话。
 
-## Recognize a returning speaker
+### 🖋️ 从第 8 秒起，换谁说话了？
 
-Choose speaker identification to start analysis. ERes2Net extracts a voiceprint, a numerical description of a voice, from short passages and compares them across the recording. Names appear above the waveform as results arrive. A pause between turns by the same person leaves a single label. Rename a speaker throughout the recording or correct an individual turn.
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 改对交接的那一刻 | 点波形或字幕前的时间。上方会出现「从此处切换发言人」，旁边显示刚才点中的时间。 |
+| 从这里换成陈老师 | 点按钮，选「陈老师」，再点「确认切换」。即使录音继续播放，起点仍是你刚才点的那一刻。 |
+| 换个起点 | 再点一次波形就能改，按 Esc 可以收起按钮。切换只影响到下一个交接点，保留已经手动更正的语句。 |
 
-Choose a clean passage with one speaker, then open **More → Speakers → Save voiceprint**. Listen to the sample and save it under the person’s name. Identification in later recordings checks saved samples first. You can add another example or remove a poor one.
+![点中音轨第 8 秒，在常用栏选「从此处切换发言人」，确认后这段声音标为陈老师](docs/demos/speaker-switch.gif)
 
-## Find, cut and cite a passage
+### 💬 复习时，先把同学的插话收起来
 
-- **Find a quote.** Type two characters to preview matches in captions and annotations. The time and speaker appear beside each match. Click to seek and highlight the caption. Narrow the search to one speaker or enter a start and end time in hours, minutes and seconds.
-- **Cut a passage.** Ctrl-drag (⌘-drag on macOS) on the waveform or select a timed caption, then delete the selected audio. The remaining audio is joined. Later captions, speaker turns and markers move with it. Press Ctrl+Z or ⌘Z in the player to restore the original audio and annotations. The deletion history lasts for the current plugin session.
-- **Cite the original audio.** With Pro, place the caret in your note, select an audio interval, and insert a block reference. The reference targets the saved recording block and carries the playback interval. It still works after reopening the note. If the editor has no caret, the reference goes directly below the recording.
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 只看老师讲题 | 识别发言人后，右键点波形上方的姓名。这个人在本条录音里的转写会收起，原音和标记都在。 |
+| 一次隐藏几个人 | 打开「••• → 发言人 → 隐藏或恢复转写」。勾选姓名后可以先看会隐藏多少句，再点「应用」。 |
+| 再听听同学问了什么 | 再右键点带划线的名字，或点「全部显示 → 应用」。隐藏期间，逐字稿搜索和文字导出也会略过这些句子。 |
 
-## Editions and permissions
+![右键点小林的名字隐藏他的转写，其他人的句子留在原处，再点一次右键恢复全文](docs/demos/speaker-hide.gif)
 
-| Feature | Lite Free | Full Free |
-| --- | --- | --- |
-| Record, import audio and subtitles, edit captions, rename speakers, mark and export | Yes | Yes |
-| Two-character search previews, speaker or time filters, cut and undo | Yes | Yes |
-| Proofread during transcription, retry a selection, optional trilingual Paraformer | — | Yes |
-| ERes2Net speaker identification and voiceprint matching across recordings | — | Yes |
+### 🎧 把这句听三遍，每遍留两秒记笔记
 
-Pro adds audio block references, synchronized notes, vocabulary-based batch corrections, and multi-range trimming with a splice preview to either edition. Enable one edition per workspace.
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 圈出难听清的那句话 | 按住 Ctrl（Mac 用 ⌘）拖过波形，点「复读」。触屏上长按后拖动，两端的手柄可以微调。 |
+| 听一句，写一句 | 次数填 3，间隔填 2 秒，点「开始复读」。次数填 0 会一直循环，点「停止复读」结束。 |
+| 把几处难点连起来 | 勾选几句带时间的字幕，再用「••• → 播放与复习 → 选段复读」。已经打过标记，也可以点「重点连播」。 |
 
-Requires SiYuan 3.8.9 or later. [Download Full 0.9.2](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.2/package.zip) · [Lite](https://github.com/jiangeeeeee/siyuan-voice-notes-lite) · [Installation and switching editions](INSTALL.md)
+![拖选一小段波形，点复读，设为三遍并留出两秒间隔，播放指针回到选区开头](docs/demos/repeat.gif)
 
-Before the first sync, check the model exclusion in the version and model settings. Install models on each device. SiYuan can still sync your recordings and notes.
+### 🎙️ 开会之前，先听听双方的声音
 
-## Demos
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 先试录 5 秒 | 从顶部声波图标点「会议录音」，或打开「••• → 录音与设备 → 录音设置与试音」。选「系统声音和麦克风」，点「试录 5 秒」后回放。试音不会写进笔记。 |
+| 对方太轻，自己的声音太响 | 选择麦克风设备，看两条音量表，分别调节大小。只想录下电脑里播放的内容，就选「只录系统声音」。 |
+| Mac 已授权，还是录不到 | macOS 14.2 及以上的思源桌面主窗口改用纯音频采集。检查「仅系统录音」里的 SiYuan，先播放一段声音再试录。 |
 
-These clips were recorded with earlier versions of the player.
+![在录音设置中选择系统声音和麦克风，观察两路音量，试录五秒后回放检查](docs/demos/setup.gif)
 
-![Select a sentence on the waveform](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@18cf96f9963a22b0d39b5d4dbb461f2218472301/docs/demos/select-transcription.gif)
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 课上到一半，耳机断了 | 双路录音中有一路断开时，另一路可以继续。按提示重新连接设备，还能设置连续无声提醒。 |
+| 想分开听两路声音 | 录制前展开「音质、双轨和无声提醒」，勾选保留两路原音。保存后点「分轨回放」，分别调音量或静音。分轨会多占空间。 |
+| 一节课录多久、占多大 | 切换三档音质，查看每小时预计占用量。可以定时停止，空间紧张时会提醒。录音中从状态栏查看计时。 |
+| 下节课接着录 | 在「录音与设备」点「接着录」。下一段会存为关联的新语音块，原录音的时间和引用不动。 |
+| 意外中断后找草稿 | 从声波图标进入「偏好与恢复 → 恢复未保存录音」，检查已经写入本机的片段，选择恢复或另存。 |
 
-<details>
-<summary>More demonstrations</summary>
+### 🎚️ 跳过长停顿，听清轻声说的那句话
 
-[The same operation in an earlier release](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@4d6c2ad7d9c156b324e990d0c7aa7b4c80b08d82/docs/demos/select-transcription.gif)
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 少听一点空白 | 打开「••• → 播放与复习 → 播放偏好」，勾选「播放时跳过长静音」，设置多长的停顿才跳过。 |
+| 让两个人听起来差不多响 | 打开「均衡人声响度」。它只改变回放效果，原录音不会被重写。 |
+| 下次从这里接着听 | 勾选「在本机记住播放位置」。还可以分别设置前进、后退秒数，以及暂停较久后回退几秒。 |
 
-![Zoom in on the timeline](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@4d6c2ad7d9c156b324e990d0c7aa7b4c80b08d82/docs/demos/zoom.gif)
+![打开播放偏好，开启跳过长静音和均衡人声响度，保存后按新设置回听](docs/demos/listen-prefs.gif)
 
-![Capture meeting audio](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.9.0/docs/demos/meeting-full.gif)
+### 📎 记笔记时，把播放器收成一行
 
-![Open the recorder](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/record.gif)
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 给正文多留几行 | 点右上角「收起」，保留播放、进度条和时间。想看波形时点「展开」。跨段落听写可用「迷你播放器」。 |
+| 跟着声音找笔记 | 在「播放与复习」开启「高亮关联正文」，需要时再打开「跟随正文滚动」。字幕也能自动翻页，手动翻阅后点「回到当前句」。 |
+| 换一套顺手的按钮 | 「•••」分成七类。到「外观与快捷键」自定义常用按钮、改按键、查操作历史。课堂、线上会议、个人口述、重点复习各有一套预设。 |
 
-![Import audio with subtitles](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/import.gif)
+![点右上角收起，语音块缩成一行，继续播放并阅读正文，再点展开找回波形](docs/demos/compact.gif)
 
-![Open the recording menu](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/menu.gif)
+### 📚 把一场讨论整理成能回听的笔记
 
-![Mark a moment](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/mark.gif)
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 记下刚才讲到哪里 | 录音时点「重点」「疑问」「待办」「决定」或「例题」。可给五类标记设置不同的快捷键。 |
+| 把待办变成勾选框 | 打开「••• → 批注与引用 → 整理笔记与章节」，在待办旁点「转为任务」，回到正文就能逐项勾选。 |
+| 做目录、写纪要 | 点「插入章节目录」，或用「会议纪要」「课堂笔记」整理已有标记。先预览，再插入语音块下方。 |
+| 摘一句原话、做张闪卡 | 选中波形，点「选段摘录」带走文字、批注与原音链接。点「制作原音闪卡」可以先听再想答案。 |
+| 看看谁引用了这段话 | 点「查看选段引用」，找到引用这段原音的文档和正文块。 |
+| 把不同课上的例题放一起 | 在「收藏与播放列表」加入选段或整条录音，调整顺序后连续播放。收藏只记录位置，不复制音频。 |
 
-![Preview a cut](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/trim.gif)
+### 🗂️ 找录音、校字幕、给文件瘦身
 
-![Take notes in time with the recording](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/sync.gif)
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 记得一句话，忘了在哪次会上 | 从声波图标打开「录音库与备份」，跨文档搜字幕、批注或标记。也能按日期、笔记本、时长、标签、标题或占用空间排序。 |
+| 先看波形，再决定从哪儿听 | 悬停看时间、发言人和字幕。放大后拖动下方缩略图，快速换到另一段。波形会缓存在本机。 |
+| 开头对得上，越听偏得越远 | 在「逐字稿与校对 → 校准字幕时间」对准第一句，再勾选「同时校准后半段」对准第二句。整体偏移时只校一处即可。 |
+| 导入和交付字幕 | 遇到重复字幕可跳过、合并、覆盖或追加。「导出逐字稿」可选 TXT、Markdown、SRT 或 VTT。 |
+| 两小时里只想留五分钟 | 选一段或勾选几句，点「另存为新录音」。直接裁剪前能看到受影响的字幕、标记、批注和已查到的引用。 |
+| 剪错了，找回原声 | 打开「音频与文件 → 撤销上次音频编辑」。本机缓存可用时，重新打开仍能恢复最近一次编辑，前提是语音块没有其他改动。 |
+| 节省存储空间 | 在录音库多选后点「批量压缩」。新文件更小、时长核对无误才会替换，撤销副本仍占空间。重复导入时可以复用已有音频。 |
+| 换电脑前做个备份 | 用「检查资源与引用」查缺失，再做「完整备份」。ZIP 可恢复成新语音块，含被隐藏的转写，文件未加密，请妥善保管。 |
+| 大录音留在硬盘 | 用「从本地文件建立外置索引」把字幕和笔记留在思源。重启后需要重新选择文件，换设备时记得带上原音。 |
 
-![Reference audio in a note](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/link.gif)
+## ✍️ 其余功能
 
-![Edit a caption](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/edit.gif)
+| 常用操作 | 用法 |
+| --- | --- |
+| 🎤 录音和导入 | 点顶部声波图标，选「开始录音」或「导入音频」。一批音频配上同名的 SRT、VTT 字幕，导入时会自动配对。 |
+| 🎛️ 回听与定位 | 点击波形定位，按空格播放或暂停。可调倍速、缩放、循环播放，也可以直接输入时间。 |
+| 📝 整段听写，也能只重听一句 | 点「语音转文字」开始本地听写，前几句出来就能校对。选中波形后点「重转选中片段」，只更新那一段。录音时也可开启「实时转写」。 |
+| 👥 区分发言人 | 点「识别发言人」，按姓名和颜色看说话顺序。单击姓名统一改名，右键点音轨色块可更正或删除该段标注。保存一小段清晰声纹，下次开会可用来匹配。 |
+| 🔎 核对难听清的句子 | 默认使用 SenseVoiceSmall，可另装普通话、粤语和英语三语模型。Windows x64 可加装[第二模型扩展](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.3/windows-x64-models.zip)，选一小段做「双模型复核」。 |
+| 🔍 在一条录音里找原话 | 输入两个字预览匹配的字幕或批注，按发言人和起止时间缩小范围。点结果回听上下文。 |
+| 🏷️ 标记、批注与纠错 | 点「＋ 标记」记录时间和备注。给句子加批注，遇到反复写错的专有名词，用词库先预览再批量更正。 |
+| 🔗 让正文能跳回原声 | 在正文放好光标，选一段波形，点「插入双链」。录音时打开正文同步，也可以把当时写下的段落与声音对应起来。 |
+| ✂️ 删掉开场的等待 | 选中波形后点「删除选中语音」，或用「裁剪录音」一次保留多段。保留下来的字幕和原音引用会跟着新的时间轴走。 |
 
-![Annotate a passage](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/annotate.gif)
+[安装说明](https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/INSTALL.md) · [使用手册](https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/docs/user/使用手册.md) · [许可证](https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/LICENSE) · [第三方声明](https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/THIRD_PARTY_NOTICES.md)
 
-![Correct a speaker label](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/speaker.gif)
+## 🕰️ 版本记录
 
-![Review vocabulary replacements](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/vocab.gif)
-
-![Transcribe a passage](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/recognize.gif)
-
-![Identify speakers](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/people.gif)
-
-![Compare two transcriptions](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/dual-review.gif)
-
-![Export the transcript](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/export.gif)
-
-![Back up recording metadata](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@v0.8.5/docs/demos/backup.gif)
-
-</details>
+| 版本 | 主要更新 |
+| --- | --- |
+| [0.9.3](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.3) | 点音轨直接切换发言人，按人隐藏转写。新增会前试音、分轨回放、复读、录音库、笔记模板和完整备份。Mac 桌面端改用纯音频采集。 |
+| [0.9.2](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.2) | 录音和回放波形换成圆角柱条，静音处只留基线。可边转写边校对，保存声纹供下一次会议使用。 |
+| [0.9.1](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.1) | 可直接删除波形选段或带时间的语句，用 Ctrl+Z 或 ⌘Z 逐次撤销。 |
+| [0.9.0](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.0) | 支持录制系统声音和麦克风，回听前先画整条波形。加入选段重转和自动区分发言人的快捷入口。 |
+| [0.8.6](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.6) | 修复 GitHub 和思源集市里的动图显示。 |
+| [0.8.5](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.5) | 新增声波图标，常用标记放到外面，其余操作分组收进菜单。 |
+| [0.8.4](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.4) | 支持按比例缩放和多段裁剪，已有引用随剪辑后的时间定位。 |
+| [0.8.3](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.3) | Full 和 Lite 分开发布。模型目录可排除在思源云同步之外。 |
+| [0.8.2](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.2) | 改进发言人区分，支持在音轨上右键更正或删除一段发言人标注。 |
