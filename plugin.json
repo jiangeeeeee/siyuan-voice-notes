@@ -19,8 +19,8 @@
     "zh-CN": "思源语音 Full"
   },
   "description": {
-    "default": "Record a meeting, proofread each passage as it is transcribed offline, and find a quote by speaker or time. Save voice samples to recognize people in later recordings.",
-    "zh-CN": "在思源里录下会议，边转写边校对。按人名或时间找回原话，选中一句可以单独重转。可保存声纹，在下一次会议中识别熟悉的声音。"
+    "default": "Record your microphone and system audio together. Full transcribes speech and identifies speakers offline. Change speakers on the waveform, hide their lines or loop a passage.",
+    "zh-CN": "Full 可同时录制麦克风和系统声音，在本地转写并识别发言人。点波形切换发言人，右键点姓名隐藏此人的转写，选中一段就能复读。"
   },
   "readme": {
     "default": "README.md",

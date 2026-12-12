@@ -4,7 +4,9 @@
 
 **v0.9.3** · 思源 3.8.9 或以上 · [下载 Full 安装包](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.3/package.zip) · [安装与版本切换](https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/INSTALL.md) · [查看 Lite](https://github.com/jiangeeeeee/siyuan-voice-notes-lite)
 
-Full 自带本地转写和发言人识别模型。已有字幕、只想录音和回听，可以选 Lite。同一工作空间只启用一个版本。
+Full 可同时录制麦克风和系统声音，在本地转写并识别发言人。点波形切换发言人，右键点姓名隐藏此人的转写，选中一段就能复读。
+
+已有字幕、只想录音和回听，可以选 Lite。同一工作空间只启用一个版本。
 
 ## 🌟 本版新增
 
