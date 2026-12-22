@@ -2,6 +2,7 @@
 
 | 版本 | 主要更新 |
 | --- | --- |
+| [0.9.4](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.4) | 导入时可新建分类，旧录音也能补分类。搜索文件名便能跳回原笔记。改进手机选文件、识别音轨和读取录音时长的方式。 |
 | [0.9.3](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.3) | 点音轨直接切换发言人，按人隐藏转写。新增会前试音、分轨回放、复读、录音库、笔记模板和完整备份。Mac 桌面端改用纯音频采集。 |
 | [0.9.2](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.2) | 录音和回放波形换成圆角柱条，静音处只留基线。可边转写边校对，保存声纹供下一次会议使用。 |
 | [0.9.1](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.1) | 可直接删除波形选段或带时间的语句，用 Ctrl+Z 或 ⌘Z 逐次撤销。 |

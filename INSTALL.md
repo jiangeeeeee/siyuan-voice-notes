@@ -8,7 +8,7 @@
 
 ## 手动安装
 
-1. 到 [Releases](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/latest) 下载 `package.zip`。
+1. 下载 [Full 0.9.4 的 package.zip](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.4/package.zip)。
 2. 结束当前录音并退出思源，将包内容解压到工作空间 `data/plugins/siyuan-voice-notes`，让 `plugin.json` 直接位于此目录。
 3. 启动思源并启用插件。不要删除 `data/assets`、正文文档或 `data/storage/petal` 中的数据。
 
@@ -20,7 +20,13 @@
 2. 旧语音块可能先显示原始 JSON。点击该块左侧的块图标，在菜单中选择“用 Full 打开此语音块（保留录音与内容）”。
 3. 插件先保存语音数据备份，再切换该块的渲染标识。块 ID、音频路径、逐字稿、人物、标记及批注都保留，已有原音链接仍指向原块。
 
-切换只影响你选择的块，不会扫描或批量改写全部笔记。两版各自保存播放偏好和全局词库设置；单条录音的词库随语音数据保留。跨设备同时编辑同一个块时，请先完成同步再切换。
+切换只影响你选择的块，不会扫描或批量改写全部笔记。两版各自保存播放偏好和全局词库设置。单条录音的词库随语音数据保留。跨设备同时编辑同一个块时，请先完成同步再切换。
+
+## 第一次导入
+
+在已打开的笔记里，点声波图标，选「导入音频」。选择一段音频，点「新建分类」给它分好类，再点「导入到当前文档」。下次从「导入记录」点标题就能回到原处。
+
+手机上找不到录音文件，可以从「浏览所有文件」进入。保存录音中断时，先去「偏好与恢复 → 恢复未保存录音」另存原音。导入、播放和转写各自依赖的系统能力不同，请先用短录音试一下。
 
 ## 开会前试音
 
@@ -37,11 +43,11 @@
 
 | 需要的功能 | 安装方法 |
 | --- | --- |
-| 本地转写和发言人识别 | 只需安装 `package.zip`，已包含 SenseVoiceSmall、Silero VAD 和发言人模型。 |
+| 本地转写和发言人识别 | 主包包含 SenseVoiceSmall、Silero VAD 和发言人模型。 |
 | Windows x64 双模型复核 | 先安装主包，再下载 [windows-x64-models.zip](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.3/windows-x64-models.zip)。退出思源，将压缩包中的 `offline` 目录合并到 `data/plugins/siyuan-voice-notes/offline`，保留主包已有文件。 |
 | 普通话、粤语和英语三语识别 | 选装 Paraformer。准备 Python 3.12，在 Full 插件目录执行 `python3.12 offline/paraformer_pack.pyc offline`。Windows 可用 `py -3.12 offline/paraformer_pack.pyc offline`。需要联网下载模型，已有同版本模型时可加 `--model-dir "模型目录"`。 |
 
-Windows 扩展只包含第二模型和运行库，不能单独安装。合并后应能找到 `offline/runtime/python.exe` 和 `offline/qwen-model/model.safetensors`。若更新插件时扩展目录被替换，请重新合并。重启思源，在「逐字稿与校对」选择「双模型复核」。
+本版沿用 0.9.3 的 Windows 扩展，已装好且可用的设备无需重复下载。扩展只包含第二模型和运行库，不能单独安装。合并后应能找到 `offline/runtime/python.exe` 和 `offline/qwen-model/model.safetensors`。若更新插件时扩展目录被替换，请重新合并。重启思源，在「逐字稿与校对」选择「双模型复核」。
 
 ### 不同步模型
 
