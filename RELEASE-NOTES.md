@@ -1,18 +1,68 @@
 # 🎙️ 思源语音 Full
 
-记得老师讲过采样定理，忘了录音放在哪篇笔记里？打开「导入记录」，搜「采样」，点标题就能回到当时的语音块。
+边听边写，语音块早就翻到上面去了。打开「同步正文笔记与音频」，按快捷键就能暂停。右下角的小窗还能调倍速、前后跳 5 秒，点录音名就回到原处。
 
-**v0.9.4** · 思源 3.8.9 或以上 · [下载 Full 安装包](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.4/package.zip) · [安装说明](https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/INSTALL.md) · [查看 Lite](https://github.com/jiangeeeeee/siyuan-voice-notes-lite)
+**v0.9.5** · 思源 3.8.9 或以上 · [下载 Full 安装包](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.5/package.zip) · [安装说明](https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/INSTALL.md) · [查看 Lite](https://github.com/jiangeeeeee/siyuan-voice-notes-lite)
 
-导入录音时就能分好类。下次搜文件名，点一下就回到原笔记。还可以录下麦克风和电脑里的声音，在本地转写、区分发言人，选中一句反复听。
-
-Full 自带本地转写和发言人识别模型。手头已有字幕，主要用来录音、听写和做笔记，也可以选 Lite。同一工作空间只启用一个版本。
+Full 带本地转写和发言人识别模型。已有字幕，主要想听录音、记笔记，可以选体积更小的 Lite。同一个工作空间只启用其中一版。
 
 ## 🌟 本版新增
 
-在笔记里点声波图标，选「导入音频」。手边有一段课堂录音，就从这里试起。
+第一次用？在笔记里点声波图标，选「导入音频」，选好文件后点「导入到当前文档」。有了语音块，就能跟着第一张动图试试。
+
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| ✍️ 写到一半先停一下 | 打开语音块上的「同步正文笔记与音频」。Mac 按 **Option（⌥）+ Shift + 空格**，Windows 和 Linux 按 **Alt + Shift + 空格**。 |
+| 🎧 刚才那句没听清 | 点右下角小窗里的左箭头，退回 5 秒。点「1×」可以放慢语速。 |
+| 📍 找回正在听的录音 | 点小窗里的录音名。即使原来的笔记已经关了，也能重新打开。 |
+| ⌨️ 换个顺手的按键 | 点语音块右上角的「••• → 外观与快捷键 → 场景与快捷键」。 |
+
+### 🖋️ 还差半句没写完，先按一下暂停
+
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 跟着动图试一次 | 在笔记里打开一条录音。勾选「同步正文笔记与音频」，点「播放」，往下翻几段，点进正文开始写。 |
+| 停下来补一句 | 按上面的组合键，或者点小窗里的「暂停」。光标留在原来的位置，补写的段落不会多出一个录音时间。 |
+| 接着听 | 再按一次组合键，或点「继续」。播放时新写的段落又会记下录音时间。在正文里单按空格仍然输入空格。 |
+
+![勾选同步后在笔记下方按快捷键暂停，补完「滤掉带外成分」，再按一次继续播放](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/sync-pause.gif)
+
+### 🎧 退回五秒，把这个词慢慢听清
+
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 重听一句 | 录音停在 00:36，点左边标着 5 的回转箭头回到 00:31。右边的箭头往前跳 5 秒。暂停时也能调位置。 |
+| 把语速放慢 | 点小窗右边的倍速，选「0.75×」。从 0.5× 到 2× 共六档，语音块里显示的倍速也会跟着变。 |
+| 保留自己习惯的快进步长 | 小窗的两个箭头固定跳 5 秒。语音块上的快进、快退仍按「播放偏好」里的秒数走。 |
+
+![从第 36 秒回退到第 31 秒，选择 0.75 倍速继续听，再向前跳 5 秒](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/sync-speed.gif)
+
+### 📎 腾点地方写字，想看波形就点录音名
+
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 给正文多留点地方 | 点右上角的向下箭头，收起后还能暂停和继续。点向上箭头，时间、倍速和跳转键就回来了。 |
+| 在另一篇笔记里接着听 | 在同一个思源窗口切换笔记。想回去看波形，点小窗里的录音名，刚才的进度和倍速都还在。 |
+| 换一条录音 | 在另一条语音块上开启同步，小窗就换成这条录音。原来那条会暂停，两段声音不会叠在一起。 |
+| 今天听到这里 | 点小窗右上角的「×」，暂停并结束同步。想再用时，重新勾选语音块上的开关即可。 |
+
+![收起小窗后点暂停，再展开并点录音名，回到原语音块时仍是刚才的进度和 1.25 倍速](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/sync-fold.gif)
+
+### ⌨️ 把暂停换成自己用惯的按键
+
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 改键 | 打开「场景与快捷键」，点「正文同步 · 暂停 / 继续」右边的按键框，直接按新组合。比如 Mac 上的 ⌥ + Shift + P。 |
+| 只想点小窗 | 选中按键框，按退格键清除。以后想换回来，点「恢复默认」。 |
+| 按了没反应 | 确认当前思源窗口已开启同步。若按键与录音、打点或播放操作冲突，先看设置里实际分配的组合。系统占用的按键也可以在这里换掉。 |
+
+![点开正文同步的按键框，改成 Option、Shift 和 P，返回正文用新按键继续播放](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/sync-keys.gif)
+
+## ✍️ 其余功能
 
 ### 🖋️ 给这段录音分个类
+
+在笔记里点声波图标，选「导入音频」。选一段课堂录音试试。
 
 | 想做什么 | 从哪里开始 |
 | --- | --- |
@@ -20,7 +70,7 @@ Full 自带本地转写和发言人识别模型。手头已有字幕，主要用
 | 把录音放进今天的笔记 | 看一眼「保存到分类」，确认是「课堂」后点「导入到当前文档」。下次直接选这个分类就行。 |
 | 一次整理几节课 | 可以多选音频，整批放进同一个分类。如果某个文件没导进去，选框里会留下它，方便单独重试。 |
 
-![选一段课堂问答，新建「课堂」分类并导入，导入记录里出现带分类的录音](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@83e972156f8f16a21bfa811b234013fb59c429f6/docs/demos/import-folder.gif)
+![选一段课堂问答，新建「课堂」分类并导入，导入记录里出现带分类的录音](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/import-folder.gif)
 
 ### 🔎 只记得两个字，也能找回那堂课
 
@@ -30,7 +80,7 @@ Full 自带本地转写和发言人识别模型。手头已有字幕，主要用
 | 回到原来写笔记的地方 | 点结果的标题或「跳转」，思源会打开原笔记，定位到对应的语音块。 |
 | 列表里没找到 | 先打开存放录音的笔记本，点「刷新」。如果是直接在思源里录的，去「录音库与备份」找。 |
 
-![筛选「课堂」并搜索「采样」，点跳转后在原笔记中看到课堂问答的波形和发言人](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@83e972156f8f16a21bfa811b234013fb59c429f6/docs/demos/import-find.gif)
+![筛选「课堂」并搜索「采样」，点跳转后在原笔记中看到课堂问答的波形和发言人](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/import-find.gif)
 
 ### 🗂️ 给以前导入的录音补上分类
 
@@ -40,7 +90,7 @@ Full 自带本地转写和发言人识别模型。手头已有字幕，主要用
 | 把「课堂」改成「通信原理」 | 点「管理分类 → 改名」。同一分类下的录音会一起换上新名字。 |
 | 不再需要这个分类 | 点「移除」，其中的录音会回到「未分类」。原笔记、音频和逐字稿都留在原处。 |
 
-![点录音右边的未分类，选课堂并保存，返回列表后分类名变成课堂](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@83e972156f8f16a21bfa811b234013fb59c429f6/docs/demos/import-move.gif)
+![点录音右边的未分类，选课堂并保存，返回列表后分类名变成课堂](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/import-move.gif)
 
 ### 📎 手机里找不到录音文件？换个入口选
 
@@ -50,17 +100,15 @@ Full 自带本地转写和发言人识别模型。手头已有字幕，主要用
 | 录音和字幕一起带进来 | 展开「字幕、名称、日期与发言人」，点「选择字幕」，可选 SRT、VTT 或 TXT。批量导入时，音频和字幕只需扩展名不同，例如「课堂问答.wav」和「课堂问答.srt」。 |
 | 先导入，稍后再整理 | 选好音频就能导入。名称、日期和发言人按需填写，不用先填标签。 |
 
-![从浏览所有文件选中课堂问答，再配上同名 SRT 字幕，导入后显示已插入一条](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@83e972156f8f16a21bfa811b234013fb59c429f6/docs/demos/import-files.gif)
+![从浏览所有文件选中课堂问答，再配上同名 SRT 字幕，导入后显示已插入一条](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/import-files.gif)
 
-### 📱 安卓端读不到时长，或录完没保存成功
+### 📱 手机读不到时长，或录完没保存成功
 
 | 遇到的情况 | 现在怎么处理 |
 | --- | --- |
 | 选了录音，却提示无法读取时长 | 插件会先读音轨信息，拿不到时长时再交给播放器试一次。即使系统没报对文件类型，也会根据文件内容辨认常见录音格式。 |
 | 结束录音后提示保留了草稿 | 先别清理应用数据。在原设备点「声波图标 → 偏好与恢复 → 恢复未保存录音」。先「另存原音」留一份，再点「恢复录音」。只能找回已写入草稿的部分。 |
 | 能导入，想知道能否转写 | 先试听一小段，再点「语音转文字」。播放和转写取决于设备的解码能力与可用内存。安卓、鸿蒙和 iOS 的真机转写效果仍待验证。 |
-
-## ✍️ 其余功能
 
 ### 🎤 先试录五秒，听听会议两头的声音
 
@@ -71,7 +119,7 @@ Full 自带本地转写和发言人识别模型。手头已有字幕，主要用
 | 留两路原音 | 录制前展开「音质、双轨和无声提醒」，勾选保留两路原音。回听时点「分轨回放」，可以单独调低或静音其中一路。 |
 | 录一整节课 | 按每小时预计占用量选音质，设置定时停止和无声提醒。双路录音断开一路时，另一路可以继续。下节课点「接着录」，新录音会与上一段关联。 |
 
-![选择系统声音和麦克风，观察两路音量，试录五秒后回放检查](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@83e972156f8f16a21bfa811b234013fb59c429f6/docs/demos/setup.gif)
+![选择系统声音和麦克风，观察两路音量，试录五秒后回放检查](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/setup.gif)
 
 ### 📝 边听边校对，哪一句没听清就重来哪一句
 
@@ -92,7 +140,7 @@ Full 自带本地转写和发言人识别模型。手头已有字幕，主要用
 | 从第八秒换成陈老师 | 点波形或字幕前的时间，再点上方的「从此处切换发言人」。选「陈老师」，点「确认切换」。播放继续往前走，刚点的起点仍会保留。 |
 | 只改一段 | 右键点音轨色块，更正或清除这段的发言人标注。原音不变。 |
 
-![点中第八秒，选择从此处切换发言人，确认后这段音轨标为陈老师](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@83e972156f8f16a21bfa811b234013fb59c429f6/docs/demos/speaker-switch.gif)
+![点中第八秒，选择从此处切换发言人，确认后这段音轨标为陈老师](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/speaker-switch.gif)
 
 ### 💬 先把同学的插话收起来
 
@@ -101,7 +149,7 @@ Full 自带本地转写和发言人识别模型。手头已有字幕，主要用
 | 只看老师讲题 | 右键点波形上方某位同学的名字，就能收起这位同学在本条录音里的转写。原音和标记都保留。 |
 | 再看看同学问了什么 | 再次右键点带划线的姓名，或选「全部显示 → 应用」。隐藏期间，逐字稿搜索和文字导出也会跳过这些句子。 |
 
-![右键点小林的姓名，逐字稿只留下其他人的发言，再次右键恢复全文](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@83e972156f8f16a21bfa811b234013fb59c429f6/docs/demos/speaker-hide.gif)
+![右键点小林的姓名，逐字稿只留下其他人的发言，再次右键恢复全文](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/speaker-hide.gif)
 
 ### 🎧 把这句听三遍，每遍留两秒做笔记
 
@@ -112,7 +160,7 @@ Full 自带本地转写和发言人识别模型。手头已有字幕，主要用
 | 连着复习几道题 | 勾选几句带时间的字幕，点「••• → 播放与复习 → 选段复读」。已经标好重点，可以直接选「重点连播」。 |
 | 把几节课的例题放一起 | 在「收藏与播放列表」加入选段或整条录音，排好顺序连续听。收藏只记位置，不会复制录音。 |
 
-![拖选波形，设置三遍复读和两秒间隔，播放指针回到所选片段的开头](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@83e972156f8f16a21bfa811b234013fb59c429f6/docs/demos/repeat.gif)
+![拖选波形，设置三遍复读和两秒间隔，播放指针回到所选片段的开头](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/repeat.gif)
 
 ### 🎚️ 跳过长停顿，听清小声回答
 
@@ -122,17 +170,17 @@ Full 自带本地转写和发言人识别模型。手头已有字幕，主要用
 | 调小两个人的音量差 | 打开「均衡人声响度」。回放时声音会更接近，原录音不会被改写。 |
 | 明天接着听 | 勾选「在本机记住播放位置」。前进、后退的秒数可以分开设，也可以设置暂停一会儿后自动退回几秒。 |
 
-![在播放偏好里开启跳过长静音和均衡人声响度，保存后按新设置回听](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@83e972156f8f16a21bfa811b234013fb59c429f6/docs/demos/listen-prefs.gif)
+![在播放偏好里开启跳过长静音和均衡人声响度，保存后按新设置回听](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/listen-prefs.gif)
 
 ### 📖 边听边写，把播放器收成一行
 
 | 想做什么 | 从哪里开始 |
 | --- | --- |
-| 给正文多留几行 | 点右上角「收起」，保留播放、进度和时间。点「展开」找回波形。跨段落听写可用「迷你播放器」。 |
+| 给正文多留几行 | 点右上角「收起」，保留播放、进度和时间。点「展开」找回波形。只想听录音时，可以开「迷你播放器」。开启正文同步时，改用右下角的同步小窗。 |
 | 听到哪句，看到哪段 | 在「播放与复习」开启「高亮关联正文」和「跟随正文滚动」。手动翻过字幕，点「回到当前句」就能跟上播放进度。 |
 | 常用按钮放到手边 | 在「••• → 外观与快捷键」调整按钮和按键。课堂、线上会议、个人口述、重点复习都有现成的预设。 |
 
-![点收起把播放器缩成一行，继续看下面的笔记，点展开恢复波形](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@83e972156f8f16a21bfa811b234013fb59c429f6/docs/demos/compact.gif)
+![点收起把播放器缩成一行，继续看下面的笔记，点展开恢复波形](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes@2e399c4c1cb6945909c9c4b510d2f3b3e2489793/docs/demos/compact.gif)
 
 ### 📌 让每条笔记都能找到原声
 
@@ -161,6 +209,7 @@ Full 自带本地转写和发言人识别模型。手头已有字幕，主要用
 
 | 版本 | 主要更新 |
 | --- | --- |
+| [0.9.5](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.5) | 开启正文同步后，在笔记里按快捷键就能暂停和继续。小窗可调速、前后跳 5 秒，点录音名就回到语音块。 |
 | [0.9.4](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.4) | 导入时可新建分类，旧录音也能补分类。搜索文件名便能跳回原笔记。改进手机选文件、识别音轨和读取录音时长的方式。 |
 | [0.9.3](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.3) | 点音轨直接切换发言人，按人隐藏转写。新增会前试音、分轨回放、复读、录音库、笔记模板和完整备份。Mac 桌面端改用纯音频采集。 |
 | [0.9.2](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.2) | 录音和回放波形换成圆角柱条，静音处只留基线。可边转写边校对，保存声纹供下一次会议使用。 |

@@ -8,7 +8,7 @@
 
 ## 手动安装
 
-1. 下载 [Full 0.9.4 的 package.zip](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.4/package.zip)。
+1. 下载 [Full 0.9.5 的 package.zip](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.5/package.zip)。
 2. 结束当前录音并退出思源，将包内容解压到工作空间 `data/plugins/siyuan-voice-notes`，让 `plugin.json` 直接位于此目录。
 3. 启动思源并启用插件。不要删除 `data/assets`、正文文档或 `data/storage/petal` 中的数据。
 
@@ -20,7 +20,13 @@
 2. 旧语音块可能先显示原始 JSON。点击该块左侧的块图标，在菜单中选择“用 Full 打开此语音块（保留录音与内容）”。
 3. 插件先保存语音数据备份，再切换该块的渲染标识。块 ID、音频路径、逐字稿、人物、标记及批注都保留，已有原音链接仍指向原块。
 
-切换只影响你选择的块，不会扫描或批量改写全部笔记。两版各自保存播放偏好和全局词库设置。单条录音的词库随语音数据保留。跨设备同时编辑同一个块时，请先完成同步再切换。
+切换只影响你选择的块，不会扫描或批量改写全部笔记。单条录音的词库随语音数据保留。跨设备同时编辑同一个块时，请先完成同步再切换。
+
+## 试用同步小窗
+
+点开一篇有录音的笔记，在语音块上勾选「同步正文笔记与音频」，点「播放」。在正文里按一次 ⌥ + Shift + 空格（Mac）或 Alt + Shift + 空格（Windows、Linux）即可暂停，再按一次继续。组合键在当前思源窗口内生效。手机上直接点右下角的播放键。
+
+点「••• → 外观与快捷键 → 场景与快捷键」可更换或清除这个快捷键。收起小窗后还可以暂停，点「×」会暂停并结束同步。
 
 ## 第一次导入
 
