@@ -1,513 +1,178 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>思源语音 Full 使用手册 0.9.5</title><style>html{color-scheme:light dark}body{max-width:870px;margin:0 auto;padding:24px 18px;font:15px/1.76 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}h1{font-size:26px}h2{font-size:21px;margin-top:2em}h3{font-size:17px;margin-top:1.75em}a{color:light-dark(#116e5b,#7cdbc7)}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:.62em .7em;border-bottom:1px solid #879da640;vertical-align:top;overflow-wrap:anywhere}td:first-child{width:28%}th{background:#19857616}img{display:block;width:100%;max-width:780px;margin:16px auto;border-radius:9px}code{overflow-wrap:anywhere}</style></head><body><h1>🎙️ 思源语音 Full 使用手册</h1>
-<p>边听边写，语音块早就翻到上面去了。打开「同步正文笔记与音频」，按快捷键就能暂停。右下角的小窗还能调倍速、前后跳 5 秒，点录音名就回到原处。</p>
-<p><strong>v0.9.5</strong> · 思源 3.8.9 或以上 · <a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.5/package.zip">下载 Full 安装包</a> · <a href="https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/INSTALL.md">安装说明</a> · <a href="https://github.com/jiangeeeeee/siyuan-voice-notes-lite">查看 Lite</a></p>
-<p>Full 带本地转写和发言人识别模型。已有字幕，主要想听录音、记笔记，可以选体积更小的 Lite。同一个工作空间只启用其中一版。</p>
-<h2>🌟 本版新增</h2>
-<p>第一次用？在笔记里点声波图标，选「导入音频」，选好文件后点「导入到当前文档」。有了语音块，就能跟着第一张动图试试。</p>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>思源语音 Full（完整版）使用手册</title><style>*{box-sizing:border-box}html{color-scheme:light dark;--bg:#fbfcfa;--text:#233431;--line:#dce6e3;--soft:#eff6f3;--accent:#116857}body{margin:auto;max-width:1040px;padding:36px 28px 76px;background:var(--bg);color:var(--text);font:16px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}h1{font-size:30px;line-height:1.35;letter-spacing:-.02em;margin:0 0 24px}h2{font-size:24px;margin:2em 0 .6em;border-top:1px solid var(--line);padding-top:1em}h3{font-size:18px;margin:1.45em 0 .35em}p{margin:8px 0}ul{padding-left:1.3em}li{margin:8px 0}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}table{width:100%;border-spacing:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}td,th{padding:14px 17px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}td+td,th+th{border-left:1px solid var(--line)}th{background:var(--soft);color:var(--accent)}table:first-of-type{table-layout:fixed}table:first-of-type th:first-child{width:45%}table:first-of-type td+td{padding:11px}strong{display:inline-block;margin-bottom:7px;font-size:18px;color:var(--accent)}img{display:block;max-width:100%;max-height:330px;border-radius:8px;margin:auto;cursor:zoom-in}tr:last-child td{border-bottom:0}table:nth-of-type(2) td:first-child{width:136px}code{overflow-wrap:anywhere}@media(max-width:650px){body{padding:22px 14px 52px;font-size:15px}h1{font-size:23px}td,th{padding:10px}table:first-of-type,table:first-of-type tbody,table:first-of-type tr,table:first-of-type td{display:block;width:100%;border:0}table:first-of-type thead{display:none}table:first-of-type tr{border:1px solid var(--line);border-radius:10px;margin-bottom:14px;overflow:hidden}table:first-of-type td{padding:15px}table:first-of-type td+td{padding:0 11px 11px}table:nth-of-type(2) td:first-child{width:88px}h2{font-size:21px}}@media(prefers-color-scheme:dark){html{--bg:#182321;--text:#dae8e5;--soft:#213c36;--line:#365149;--accent:#8adec7}}</style></head><body><h1>思源语音 Full（完整版）使用手册</h1>
 <table>
 <thead>
 <tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
+<th style="text-align: left;">功能和用法</th>
+<th style="text-align: center;">操作动图（点开看大图）</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>✍️ 写到一半先停一下</td>
-<td>打开语音块上的「同步正文笔记与音频」。Mac 按 <strong>Option（⌥）+ Shift + 空格</strong>，Windows 和 Linux 按 <strong>Alt + Shift + 空格</strong>。</td>
+<td style="text-align: left;"><strong>录音和导入</strong><br>点顶栏的声波图标录音或导入音频。完整版自带离线转写和发言人识别模型，逐字稿里的专业词可以存进词库。录到一半可以暂停，接着录还是同一条。</td>
+<td style="text-align: center;"><a href="../demos/record.gif"><img alt="在笔记里开始录音、暂停并保存" src="../demos/record.gif" /></a></td>
 </tr>
 <tr>
-<td>🎧 刚才那句没听清</td>
-<td>点右下角小窗里的左箭头，退回 5 秒。点「1×」可以放慢语速。</td>
+<td style="text-align: left;"><strong>离线转写</strong><br>点「语音转文字」，整条录音就在本机转成逐字稿。听着不对，可以选一段波形，点「重转选中片段」，也可以单独重转一句。</td>
+<td style="text-align: center;"><a href="../demos/recognize.gif"><img alt="指定一小段录音重新转写" src="../demos/recognize.gif" /></a></td>
 </tr>
 <tr>
-<td>📍 找回正在听的录音</td>
-<td>点小窗里的录音名。即使原来的笔记已经关了，也能重新打开。</td>
+<td style="text-align: left;"><strong>专业词库</strong><br>打开「逐字稿与校对 → 管理全局词库」。比如「采样定理」是词汇，「采样定位 → 采样定理」是一条规则。搜对的、错的写法，都能找到这条规则。</td>
+<td style="text-align: center;"><a href="../demos/lex-terms.gif"><img alt="添加一条采样定理的纠错规则，再按关键词查找" src="../demos/lex-terms.gif" /></a></td>
 </tr>
 <tr>
-<td>⌨️ 换个顺手的按键</td>
-<td>点语音块右上角的「••• → 外观与快捷键 → 场景与快捷键」。</td>
+<td style="text-align: left;"><strong>快速校对</strong><br>点「批注与编辑」，选中错词，再点「校对与词库」。把“混蝶”改成“混叠”，可以点「只改这一处」。想连着改几句，就点「预览整条录音」，勾选要改的语段。</td>
+<td style="text-align: center;"><a href="../demos/lex-proof.gif"><img alt="从词库选择混叠，逐句核对后勾选替换范围" src="../demos/lex-proof.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>词库导入和备份</strong><br>一行一个词的 TXT 可以直接导入。想连纠错规则一起带走，导出 JSON。两份词库对同一个错词给出的改法不同，你可以逐条选，没勾选的保留原写法。</td>
+<td style="text-align: center;"><a href="../demos/lex-import.gif"><img alt="导入两条有冲突的规则，只替换其中一条" src="../demos/lex-import.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>边听边记</strong><br>勾选「同步正文笔记与音频」，在正文里接着写。Mac 按 Option + Shift + 空格暂停，再按一次继续。Windows 和 Linux 把 Option 换成 Alt。</td>
+<td style="text-align: center;"><a href="../demos/sync-pause.gif"><img alt="光标留在正文，用快捷键暂停和继续" src="../demos/sync-pause.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>悬浮播放器</strong><br>录音滑出屏幕后，右下角的小窗还能控制播放。点左右箭头前后跳 5 秒，点倍速数字调快慢。小窗可以收起，点录音名就能回到语音块。</td>
+<td style="text-align: center;"><a href="../demos/sync-speed.gif"><img alt="在右下角调倍速、回退五秒" src="../demos/sync-speed.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>原音双链</strong><br>在正文里放好光标，点「插入双链」。以后点这条链接，就能从刚才听到的地方回放。也可以框选一段波形，复制这段音频的链接。</td>
+<td style="text-align: center;"><a href="../demos/link.gif"><img alt="从正文里的原音链接回到对应的录音位置" src="../demos/link.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>逐句复听</strong><br>选一句话或一段波形，设置播放次数和每遍之间的停顿。留两秒写笔记，下一遍会自己接上。</td>
+<td style="text-align: center;"><a href="../demos/repeat.gif"><img alt="选定一句，设置重复次数和间隔" src="../demos/repeat.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>区分发言人</strong><br>先让插件分出不同的声音，再给发言人改名。两人接话的地方分得不准，点时间轴上的交接处就能修正。</td>
+<td style="text-align: center;"><a href="../demos/speaker-switch.gif"><img alt="在接话的位置改发言人" src="../demos/speaker-switch.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>按人看逐字稿</strong><br>只想看某个人说了什么，可以暂时隐藏其他人的转写。要看完整对话，再勾回来就好。原音和文字都会保留。</td>
+<td style="text-align: center;"><a href="../demos/speaker-hide.gif"><img alt="隐藏部分发言人的转写，再切回完整对话" src="../demos/speaker-hide.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>标记和批注</strong><br>听到想记的地方，点「＋ 标记」写几句备注。给某句话加批注，过后搜字幕或批注里的字，就能回到对应的时间。</td>
+<td style="text-align: center;"><a href="../demos/mark.gif"><img alt="给录音加时间标记和备注" src="../demos/mark.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>分类和查找</strong><br>导入时就能选分类，以前的录音也能补上。按文件名或分类查找，点结果打开当时存放录音的笔记。</td>
+<td style="text-align: center;"><a href="../demos/import-find.gif"><img alt="在导入记录里查找录音，跳回原笔记" src="../demos/import-find.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>会议录音</strong><br>在电脑上选好麦克风和系统声音，先点「试录 5 秒」听听两边的音量。正式录音前，记得征得大家同意。</td>
+<td style="text-align: center;"><a href="../demos/setup.gif"><img alt="选择录音来源，试录后回听" src="../demos/setup.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>播放偏好</strong><br>可以跳过较长的静音，也能把轻声说的几句调得更清楚。设置只影响回放，保留原录音。</td>
+<td style="text-align: center;"><a href="../demos/listen-prefs.gif"><img alt="打开播放偏好，调节静音和音量选项" src="../demos/listen-prefs.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>字幕校时和导出</strong><br>字幕整体早了几秒，对准第一句即可。越往后偏得越远，再勾选「同时校准后半段」。整理好的逐字稿可导出 TXT、Markdown、SRT 或 VTT。</td>
+<td style="text-align: center;"><a href="../demos/export.gif"><img alt="选择逐字稿和字幕的导出格式" src="../demos/export.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>剪辑和另存</strong><br>在波形上拖选片段，或勾选几句，点「另存为新录音」就能留下这一段。还打算回听完整内容的话，留着原录音更方便。</td>
+<td style="text-align: center;"><a href="../demos/trim.gif"><img alt="选中一段音频，查看裁剪范围" src="../demos/trim.gif" /></a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>录音备份</strong><br>在「录音库与备份」检查原音和引用，再做完整备份。恢复后会生成新的语音块。备份里也有隐藏的转写，ZIP 没有加密，请妥善保管。</td>
+<td style="text-align: center;"><a href="../demos/backup.gif"><img alt="在录音库中备份录音和笔记" src="../demos/backup.gif" /></a></td>
 </tr>
 </tbody>
 </table>
-<h3>🖋️ 还差半句没写完，先按一下暂停</h3>
+<h2>更新日志</h2>
+<h3>0.9.6 · 2026 年 12 月 26 日</h3>
+<ul>
+<li>专业词库把「词汇」和「纠错规则」分开列了。窗口顶上会写明「全局」或「本条录音」。同一个错词有两种改法时，优先用本条录音的规则。</li>
+<li>快速校对会先显示改完的整句话。同一个词出现几次，可以只改选中的那一次，也能先预览整条录音，逐段勾选。比如把“混蝶现象”改成“混叠现象”，现在只会补上需要改的“混叠”。</li>
+<li>导入词库遇到冲突，可以逐条决定保留哪种写法。翻页后，前面勾过的项还在。导出 TXT 只带词汇，JSON 会连规则一起保存。</li>
+<li>修正逐字稿、批量替换或删除带批注的语段后，可以撤销。撤销改稿会还原文字和原有批注，已保存到全局词库的规则仍然保留。</li>
+<li>词库没读出来，仍能校对当前录音。逐字稿已保存、词库写入失败时，可以单独重试词库，之前改好的内容不会再替换一遍。</li>
+<li>修复第一次手动添加转写后，接着写的语段可能丢失的问题。保存前会检查起止时间，填错了可以留在原窗口修改。</li>
+</ul>
+<h3>以前的版本</h3>
 <table>
 <thead>
 <tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
+<th>版本</th>
+<th>主要更新</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>跟着动图试一次</td>
-<td>在笔记里打开一条录音。勾选「同步正文笔记与音频」，点「播放」，往下翻几段，点进正文开始写。</td>
+<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.5">0.9.5</a></td>
+<td>开启正文同步后，在笔记里按快捷键就能暂停和继续。小窗可调速、前后跳 5 秒，点录音名就回到语音块。</td>
 </tr>
 <tr>
-<td>停下来补一句</td>
-<td>按上面的组合键，或者点小窗里的「暂停」。光标留在原来的位置，补写的段落不会多出一个录音时间。</td>
+<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.4">0.9.4</a></td>
+<td>导入时可新建分类，旧录音也能补分类。搜索文件名便能跳回原笔记。改进手机选文件、识别音轨和读取录音时长的方式。</td>
 </tr>
 <tr>
-<td>接着听</td>
-<td>再按一次组合键，或点「继续」。播放时新写的段落又会记下录音时间。在正文里单按空格仍然输入空格。</td>
-</tr>
-</tbody>
-</table>
-<p><img loading="lazy" alt="勾选同步后在笔记下方按快捷键暂停，补完「滤掉带外成分」，再按一次继续播放" src="../demos/sync-pause.gif" /></p>
-<h3>🎧 退回五秒，把这个词慢慢听清</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>重听一句</td>
-<td>录音停在 00:36，点左边标着 5 的回转箭头回到 00:31。右边的箭头往前跳 5 秒。暂停时也能调位置。</td>
+<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.3">0.9.3</a></td>
+<td>点音轨直接切换发言人，按人隐藏转写。新增会前试音、分轨回放、复读、录音库、笔记模板和完整备份。Mac 桌面端改用纯音频采集。</td>
 </tr>
 <tr>
-<td>把语速放慢</td>
-<td>点小窗右边的倍速，选「0.75×」。从 0.5× 到 2× 共六档，语音块里显示的倍速也会跟着变。</td>
+<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.2">0.9.2</a></td>
+<td>录音和回放波形换成圆角柱条，静音处只留基线。可边转写边校对，保存声纹供下一次会议使用。</td>
 </tr>
 <tr>
-<td>保留自己习惯的快进步长</td>
-<td>小窗的两个箭头固定跳 5 秒。语音块上的快进、快退仍按「播放偏好」里的秒数走。</td>
-</tr>
-</tbody>
-</table>
-<p><img loading="lazy" alt="从第 36 秒回退到第 31 秒，选择 0.75 倍速继续听，再向前跳 5 秒" src="../demos/sync-speed.gif" /></p>
-<h3>📎 腾点地方写字，想看波形就点录音名</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>给正文多留点地方</td>
-<td>点右上角的向下箭头，收起后还能暂停和继续。点向上箭头，时间、倍速和跳转键就回来了。</td>
+<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.1">0.9.1</a></td>
+<td>可直接删除波形选段或带时间的语句，用 Ctrl+Z 或 ⌘Z 逐次撤销。</td>
 </tr>
 <tr>
-<td>在另一篇笔记里接着听</td>
-<td>在同一个思源窗口切换笔记。想回去看波形，点小窗里的录音名，刚才的进度和倍速都还在。</td>
+<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.0">0.9.0</a></td>
+<td>支持录制系统声音和麦克风，回听前先画整条波形。加入选段重转和自动区分发言人的快捷入口。</td>
 </tr>
 <tr>
-<td>换一条录音</td>
-<td>在另一条语音块上开启同步，小窗就换成这条录音。原来那条会暂停，两段声音不会叠在一起。</td>
+<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.6">0.8.6</a></td>
+<td>修复 GitHub 和思源集市里的动图显示。</td>
 </tr>
 <tr>
-<td>今天听到这里</td>
-<td>点小窗右上角的「×」，暂停并结束同步。想再用时，重新勾选语音块上的开关即可。</td>
+<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.5">0.8.5</a></td>
+<td>新增声波图标，常用标记放到外面，其余操作分组收进菜单。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.4">0.8.4</a></td>
+<td>支持按比例缩放和多段裁剪，已有引用随剪辑后的时间定位。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.3">0.8.3</a></td>
+<td>Full 和 Lite 分开发布。模型目录可排除在思源云同步之外。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.2">0.8.2</a></td>
+<td>改进发言人区分，支持在音轨上右键更正或删除一段发言人标注。</td>
 </tr>
 </tbody>
 </table>
-<p><img loading="lazy" alt="收起小窗后点暂停，再展开并点录音名，回到原语音块时仍是刚才的进度和 1.25 倍速" src="../demos/sync-fold.gif" /></p>
-<h3>⌨️ 把暂停换成自己用惯的按键</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>改键</td>
-<td>打开「场景与快捷键」，点「正文同步 · 暂停 / 继续」右边的按键框，直接按新组合。比如 Mac 上的 ⌥ + Shift + P。</td>
-</tr>
-<tr>
-<td>只想点小窗</td>
-<td>选中按键框，按退格键清除。以后想换回来，点「恢复默认」。</td>
-</tr>
-<tr>
-<td>按了没反应</td>
-<td>确认当前思源窗口已开启同步。若按键与录音、打点或播放操作冲突，先看设置里实际分配的组合。系统占用的按键也可以在这里换掉。</td>
-</tr>
-</tbody>
-</table>
-<p><img loading="lazy" alt="点开正文同步的按键框，改成 Option、Shift 和 P，返回正文用新按键继续播放" src="../demos/sync-keys.gif" /></p>
-<h2>✍️ 其余功能</h2>
-<h3>🖋️ 给这段录音分个类</h3>
-<p>在笔记里点声波图标，选「导入音频」。选一段课堂录音试试。</p>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>建一个「课堂」分类</td>
-<td>在「导入文件」里点「选择音频文件」，再点「新建分类」。填入「课堂」，点「新建」。</td>
-</tr>
-<tr>
-<td>把录音放进今天的笔记</td>
-<td>看一眼「保存到分类」，确认是「课堂」后点「导入到当前文档」。下次直接选这个分类就行。</td>
-</tr>
-<tr>
-<td>一次整理几节课</td>
-<td>可以多选音频，整批放进同一个分类。如果某个文件没导进去，选框里会留下它，方便单独重试。</td>
-</tr>
-</tbody>
-</table>
-<p><img loading="lazy" alt="选一段课堂问答，新建「课堂」分类并导入，导入记录里出现带分类的录音" src="../demos/import-folder.gif" /></p>
-<h3>🔎 只记得两个字，也能找回那堂课</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>找上次的课堂问答</td>
-<td>切到「导入记录」，分类选「课堂」，搜「采样」。录音标题、原文件名、笔记本名和笔记路径都能搜。</td>
-</tr>
-<tr>
-<td>回到原来写笔记的地方</td>
-<td>点结果的标题或「跳转」，思源会打开原笔记，定位到对应的语音块。</td>
-</tr>
-<tr>
-<td>列表里没找到</td>
-<td>先打开存放录音的笔记本，点「刷新」。如果是直接在思源里录的，去「录音库与备份」找。</td>
-</tr>
-</tbody>
-</table>
-<p><img loading="lazy" alt="筛选「课堂」并搜索「采样」，点跳转后在原笔记中看到课堂问答的波形和发言人" src="../demos/import-find.gif" /></p>
-<h3>🗂️ 给以前导入的录音补上分类</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>整理旧录音</td>
-<td>在「导入记录」点录音右侧的「未分类」，选「课堂」，点「保存分类」。已经分过类的，点原分类名就能改。</td>
-</tr>
-<tr>
-<td>把「课堂」改成「通信原理」</td>
-<td>点「管理分类 → 改名」。同一分类下的录音会一起换上新名字。</td>
-</tr>
-<tr>
-<td>不再需要这个分类</td>
-<td>点「移除」，其中的录音会回到「未分类」。原笔记、音频和逐字稿都留在原处。</td>
-</tr>
-</tbody>
-</table>
-<p><img loading="lazy" alt="点录音右边的未分类，选课堂并保存，返回列表后分类名变成课堂" src="../demos/import-move.gif" /></p>
-<h3>📎 手机里找不到录音文件？换个入口选</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>录音在文件夹里，选择列表却是空的</td>
-<td>点「浏览所有文件」，从文件夹直接选录音。云盘里的文件请先下载到本机。</td>
-</tr>
-<tr>
-<td>录音和字幕一起带进来</td>
-<td>展开「字幕、名称、日期与发言人」，点「选择字幕」，可选 SRT、VTT 或 TXT。批量导入时，音频和字幕只需扩展名不同，例如「课堂问答.wav」和「课堂问答.srt」。</td>
-</tr>
-<tr>
-<td>先导入，稍后再整理</td>
-<td>选好音频就能导入。名称、日期和发言人按需填写，不用先填标签。</td>
-</tr>
-</tbody>
-</table>
-<p><img loading="lazy" alt="从浏览所有文件选中课堂问答，再配上同名 SRT 字幕，导入后显示已插入一条" src="../demos/import-files.gif" /></p>
-<h3>📱 手机读不到时长，或录完没保存成功</h3>
-<table>
-<thead>
-<tr>
-<th>遇到的情况</th>
-<th>现在怎么处理</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>选了录音，却提示无法读取时长</td>
-<td>插件会先读音轨信息，拿不到时长时再交给播放器试一次。即使系统没报对文件类型，也会根据文件内容辨认常见录音格式。</td>
-</tr>
-<tr>
-<td>结束录音后提示保留了草稿</td>
-<td>先别清理应用数据。在原设备点「声波图标 → 偏好与恢复 → 恢复未保存录音」。先「另存原音」留一份，再点「恢复录音」。只能找回已写入草稿的部分。</td>
-</tr>
-<tr>
-<td>能导入，想知道能否转写</td>
-<td>先试听一小段，再点「语音转文字」。播放和转写取决于设备的解码能力与可用内存。安卓、鸿蒙和 iOS 的真机转写效果仍待验证。</td>
-</tr>
-</tbody>
-</table>
-<h3>🎤 先试录五秒，听听会议两头的声音</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>随手记段语音</td>
-<td>在正文点好位置，从声波图标选「开始录音」。录完点「结束录音」，笔记里会出现一个可以播放的语音块。</td>
-</tr>
-<tr>
-<td>录下线上会议</td>
-<td>在电脑上选「会议录音 → 系统声音和麦克风」，点「试录 5 秒」。听听双方音量，再分别调节。只听网课可以选「只录系统声音」。</td>
-</tr>
-<tr>
-<td>留两路原音</td>
-<td>录制前展开「音质、双轨和无声提醒」，勾选保留两路原音。回听时点「分轨回放」，可以单独调低或静音其中一路。</td>
-</tr>
-<tr>
-<td>录一整节课</td>
-<td>按每小时预计占用量选音质，设置定时停止和无声提醒。双路录音断开一路时，另一路可以继续。下节课点「接着录」，新录音会与上一段关联。</td>
-</tr>
-</tbody>
-</table>
-<p><img loading="lazy" alt="选择系统声音和麦克风，观察两路音量，试录五秒后回放检查" src="../demos/setup.gif" /></p>
-<h3>📝 边听边校对，哪一句没听清就重来哪一句</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>得到带时间的逐字稿</td>
-<td>在语音块上点「语音转文字」，前几句出来就能开始校对。录音时也能开启「实时转写」。</td>
-</tr>
-<tr>
-<td>只重转一句</td>
-<td>按住 Ctrl 或 ⌘ 拖选波形，点「重转选中片段」。也可以按住同一个键分别点起点和终点。</td>
-</tr>
-<tr>
-<td>对照另一份识别结果</td>
-<td>默认使用 SenseVoiceSmall。Windows x64 可加装<a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.3/windows-x64-models.zip">第二模型扩展</a>，选一小段做「双模型复核」。普通话、粤语和英语还可选装 Paraformer。</td>
-</tr>
-<tr>
-<td>专有名词总被听错</td>
-<td>把常见错字和正确写法放进词库。先预览会改到哪些句子，再批量更正。</td>
-</tr>
-<tr>
-<td>字幕越来越慢</td>
-<td>在「逐字稿与校对 → 校准字幕时间」对准第一句，再选「同时校准后半段」，对准靠后的一句。整段只差几秒，校准一处就够了。</td>
-</tr>
-<tr>
-<td>找到一句原话</td>
-<td>在录音内搜字幕和批注，按发言人或时间缩小范围。想跨笔记搜索，到「录音库与备份」里找。</td>
-</tr>
-</tbody>
-</table>
-<h3>🖊️ 老师从第八秒开始接话，改一下分界</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>分清谁在说话</td>
-<td>点「识别发言人」，音轨会用颜色区分不同的人。点姓名可统一改名。保存一小段清晰声纹，下次开会还能用来匹配。</td>
-</tr>
-<tr>
-<td>从第八秒换成陈老师</td>
-<td>点波形或字幕前的时间，再点上方的「从此处切换发言人」。选「陈老师」，点「确认切换」。播放继续往前走，刚点的起点仍会保留。</td>
-</tr>
-<tr>
-<td>只改一段</td>
-<td>右键点音轨色块，更正或清除这段的发言人标注。原音不变。</td>
-</tr>
-</tbody>
-</table>
-<p><img loading="lazy" alt="点中第八秒，选择从此处切换发言人，确认后这段音轨标为陈老师" src="../demos/speaker-switch.gif" /></p>
-<h3>💬 先把同学的插话收起来</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>只看老师讲题</td>
-<td>右键点波形上方某位同学的名字，就能收起这位同学在本条录音里的转写。原音和标记都保留。</td>
-</tr>
-<tr>
-<td>再看看同学问了什么</td>
-<td>再次右键点带划线的姓名，或选「全部显示 → 应用」。隐藏期间，逐字稿搜索和文字导出也会跳过这些句子。</td>
-</tr>
-</tbody>
-</table>
-<p><img loading="lazy" alt="右键点小林的姓名，逐字稿只留下其他人的发言，再次右键恢复全文" src="../demos/speaker-hide.gif" /></p>
-<h3>🎧 把这句听三遍，每遍留两秒做笔记</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>快速定位</td>
-<td>点波形后按空格播放或暂停。放大波形，拖下方缩略图换一段，也能输入时间直接跳过去。</td>
-</tr>
-<tr>
-<td>听一句，写一句</td>
-<td>按住 Ctrl 或 ⌘ 拖选波形，触屏上长按后拖动。点「复读」，次数填 3，间隔填 2 秒，再点「开始复读」。填 0 可以一直循环。</td>
-</tr>
-<tr>
-<td>连着复习几道题</td>
-<td>勾选几句带时间的字幕，点「••• → 播放与复习 → 选段复读」。已经标好重点，可以直接选「重点连播」。</td>
-</tr>
-<tr>
-<td>把几节课的例题放一起</td>
-<td>在「收藏与播放列表」加入选段或整条录音，排好顺序连续听。收藏只记位置，不会复制录音。</td>
-</tr>
-</tbody>
-</table>
-<p><img loading="lazy" alt="拖选波形，设置三遍复读和两秒间隔，播放指针回到所选片段的开头" src="../demos/repeat.gif" /></p>
-<h3>🎚️ 跳过长停顿，听清小声回答</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>少等几秒</td>
-<td>打开「••• → 播放与复习 → 播放偏好」，勾选「播放时跳过长静音」，设置停顿多久才跳过。</td>
-</tr>
-<tr>
-<td>调小两个人的音量差</td>
-<td>打开「均衡人声响度」。回放时声音会更接近，原录音不会被改写。</td>
-</tr>
-<tr>
-<td>明天接着听</td>
-<td>勾选「在本机记住播放位置」。前进、后退的秒数可以分开设，也可以设置暂停一会儿后自动退回几秒。</td>
-</tr>
-</tbody>
-</table>
-<p><img loading="lazy" alt="在播放偏好里开启跳过长静音和均衡人声响度，保存后按新设置回听" src="../demos/listen-prefs.gif" /></p>
-<h3>📖 边听边写，把播放器收成一行</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>给正文多留几行</td>
-<td>点右上角「收起」，保留播放、进度和时间。点「展开」找回波形。只想听录音时，可以开「迷你播放器」。开启正文同步时，改用右下角的同步小窗。</td>
-</tr>
-<tr>
-<td>听到哪句，看到哪段</td>
-<td>在「播放与复习」开启「高亮关联正文」和「跟随正文滚动」。手动翻过字幕，点「回到当前句」就能跟上播放进度。</td>
-</tr>
-<tr>
-<td>常用按钮放到手边</td>
-<td>在「••• → 外观与快捷键」调整按钮和按键。课堂、线上会议、个人口述、重点复习都有现成的预设。</td>
-</tr>
-</tbody>
-</table>
-<p><img loading="lazy" alt="点收起把播放器缩成一行，继续看下面的笔记，点展开恢复波形" src="../demos/compact.gif" /></p>
-<h3>📌 让每条笔记都能找到原声</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>先记下讲到哪里</td>
-<td>录音时点「重点」「疑问」「待办」「决定」或「例题」。回放时点「＋ 标记」，可补写备注，也能给句子加批注。</td>
-</tr>
-<tr>
-<td>从正文回听原话</td>
-<td>写笔记时勾选「同步正文笔记与音频」。事后要补一段，先在正文放好光标，选中波形后点「插入双链」。</td>
-</tr>
-<tr>
-<td>把原话做成复习卡</td>
-<td>点「选段摘录」带走文字、批注和原音链接，或点「制作原音闪卡」。点「查看选段引用」能找到引用过这段话的笔记。</td>
-</tr>
-<tr>
-<td>下课后整理笔记</td>
-<td>在「批注与引用 → 整理笔记与章节」里插入章节目录，或选「课堂笔记」「会议纪要」，预览后插到语音块下方。待办事项可以点「转为任务」。</td>
-</tr>
-</tbody>
-</table>
-<h3>✂️ 两个小时的录音，只留下最有用的五分钟</h3>
-<table>
-<thead>
-<tr>
-<th>想做什么</th>
-<th>从哪里开始</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>先留一份节选</td>
-<td>选一段波形或勾选几句，点「另存为新录音」。原来两小时的录音还在。</td>
-</tr>
-<tr>
-<td>直接剪掉等待时间</td>
-<td>点「删除选中语音」，或用「裁剪录音」一次保留多段。先检查受影响的标记和引用，剪完后保留部分的字幕和原音链接会跟着新时间走。</td>
-</tr>
-<tr>
-<td>刚才剪多了</td>
-<td>按 Ctrl+Z 或 ⌘Z，也可以点「音频与文件 → 撤销上次音频编辑」。重新打开后，恢复上一次编辑需要本机缓存还在，且语音块没有其他改动。</td>
-</tr>
-<tr>
-<td>导出字幕和讲稿</td>
-<td>点「导出逐字稿」，选 TXT、Markdown、SRT 或 VTT。已有字幕也能导入，重复时可以跳过、合并、覆盖或追加。</td>
-</tr>
-<tr>
-<td>清理空间</td>
-<td>在「录音库与备份」按占用空间排序，多选后点「批量压缩」。只在文件变小且时长核对无误后替换，撤销副本仍会占用空间。</td>
-</tr>
-<tr>
-<td>大文件留在硬盘</td>
-<td>选「从本地文件建立外置索引」，把字幕和笔记留在思源。重启后要重新选择文件，换设备时记得带上原音。</td>
-</tr>
-<tr>
-<td>换电脑前做个备份</td>
-<td>先「检查资源与引用」，再做「完整备份」。ZIP 能恢复成新语音块，其中也包含隐藏的转写。备份没有加密，请妥善保管。</td>
-</tr>
-</tbody>
-</table>
-<p><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/INSTALL.md">安装说明</a> · <a href="https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/docs/user/使用手册.md">使用手册</a> · <a href="https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/LICENSE">许可证</a> · <a href="https://github.com/jiangeeeeee/siyuan-voice-notes/blob/main/THIRD_PARTY_NOTICES.md">第三方声明</a></p>
-<h2>🧰 安装与设备</h2>
-<p>需要思源 3.8.9 或更新版本。先备份工作空间，再安装或更新插件。</p>
-<h3>从集市安装</h3>
+<h2>安装和版本选择</h2>
+<p>在思源 3.8.9 或更高版本里，打开「设置 → 集市 → 插件」，搜索「思源语音 Full」。Full 带本地转写和发言人识别模型。手头已经有字幕，只想回听、校对、做笔记，也可以装体积小些的 <a href="https://github.com/jiangeeeeee/siyuan-voice-notes-lite">Lite</a>。</p>
+<p>思源 3.9.0 的「安装本地包」最多接收 128 MiB。完整版带语音模型，超过了<a href="https://github.com/siyuan-note/siyuan/blob/v3.9.0/kernel/bazaar/local.go#L23-L27">这个上限</a>。请直接在集市里安装或更新。手动安装时，先退出思源，再按下面的说明解压。 同一个工作空间只启用其中一版，免得出现两个录音入口。</p>
+<p><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.6/package.zip">下载 0.9.6 安装包</a>　·　<a href="https://github.com/jiangeeeeee/siyuan-voice-notes/blob/v0.9.6/INSTALL.md">安装与版本切换</a>　·　<a href="https://github.com/jiangeeeeee/siyuan-voice-notes/issues">反馈问题</a></p>
+<h2>词库在哪里</h2>
+<p>点语音块的「更多操作 → 逐字稿与校对」。常用的人名、专业词放在「管理全局词库」里。只在这段录音里用一次的改法，放进「本条录音附加词库」。要按规则检查已有文字，点「按纠错词库预览替换」。</p>
+<p>加进词库的词，校对时可以直接选。纠错规则要等你确认才替换。专业词库、正文同步和精确原音双链的可用范围，可以在插件设置里查看。</p>
+<h2>录音和文件</h2>
+<ul>
+<li>录音中断后，先在原设备点「声波图标 → 偏好与恢复 → 恢复未保存录音」，把已经写入草稿的原音另存一份。</li>
+<li>手机里找不到音频，可以点「浏览所有文件」。系统声音采集取决于设备和系统权限，正式录制前请先试音。</li>
+<li>录音文件很大，也可以只建外置索引。重启后需重新选择原文件，换电脑时记得带上原音。</li>
+<li>主包已含 SenseVoiceSmall 和发言人模型。Paraformer 需要另装，Windows x64 的双模型复核沿用 0.9.3 的扩展包。已装好且能正常使用的扩展无需重复下载。</li>
+</ul>
+<h2>更多操作</h2>
+<ul>
+<li>点「更多操作 → 外观与快捷键 → 场景与快捷键」，可以更换或清除暂停键。快捷键只在当前思源窗口开启正文同步后生效。</li>
+<li>导入同名的音频与 SRT、VTT 字幕可以自动配对。遇到重复字幕，先核对想保留的版本，再选跳过、合并、覆盖或追加。</li>
+<li>波形上拖选一段可以复听。放大后拖下方的缩略图，就能移动到另一段。</li>
+<li>想给其他人发一份逐字稿，点「逐字稿与校对 → 导出逐字稿」。原文和批注里如有私人信息，请先核对要分享的内容。</li>
+</ul>
+<h2>安装细节</h2>
 <p>在思源的插件集市中选择“思源语音 Full”。也可以从本页的版本下载链接手动安装。</p>
 <h3>手动安装</h3>
+<p>完整版约 206 MiB，超过了思源 3.9.0「安装本地包」的 <a href="https://github.com/siyuan-note/siyuan/blob/v3.9.0/kernel/bazaar/local.go#L23-L27">128 MiB 上限</a>。请在集市里直接安装，或按下面的步骤解压。更新时请保留已经装好的扩展模型。</p>
 <ol>
-<li>下载 <a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.5/package.zip">Full 0.9.5 的 package.zip</a>。</li>
+<li>下载 <a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.6/package.zip">Full 0.9.6 的 package.zip</a>。</li>
 <li>结束当前录音并退出思源，将包内容解压到工作空间 <code>data/plugins/siyuan-voice-notes</code>，让 <code>plugin.json</code> 直接位于此目录。</li>
 <li>启动思源并启用插件。不要删除 <code>data/assets</code>、正文文档或 <code>data/storage/petal</code> 中的数据。</li>
 </ol>
@@ -519,7 +184,9 @@
 <li>插件先保存语音数据备份，再切换该块的渲染标识。块 ID、音频路径、逐字稿、人物、标记及批注都保留，已有原音链接仍指向原块。</li>
 </ol>
 <p>切换只影响你选择的块，不会扫描或批量改写全部笔记。单条录音的词库随语音数据保留。跨设备同时编辑同一个块时，请先完成同步再切换。</p>
-<h3>试用同步小窗</h3>
+<h3>使用专业词库</h3>
+<p>在语音块的「更多操作 → 逐字稿与校对」里打开全局或本条录音的词库。词汇用于校对时选词，纠错规则会列出替换预览。只有确认后才改动文字。导入 TXT 时每行写一个词。转移完整词库请用 JSON。</p>
+<h3>使用同步小窗</h3>
 <p>点开一篇有录音的笔记，在语音块上勾选「同步正文笔记与音频」，点「播放」。在正文里按一次 ⌥ + Shift + 空格（Mac）或 Alt + Shift + 空格（Windows、Linux）即可暂停，再按一次继续。组合键在当前思源窗口内生效。手机上直接点右下角的播放键。</p>
 <p>点「••• → 外观与快捷键 → 场景与快捷键」可更换或清除这个快捷键。收起小窗后还可以暂停，点「×」会暂停并结束同步。</p>
 <h3>第一次导入</h3>
@@ -578,59 +245,4 @@
 </table>
 <p>本版沿用 0.9.3 的 Windows 扩展，已装好且可用的设备无需重复下载。扩展只包含第二模型和运行库，不能单独安装。合并后应能找到 <code>offline/runtime/python.exe</code> 和 <code>offline/qwen-model/model.safetensors</code>。若更新插件时扩展目录被替换，请重新合并。重启思源，在「逐字稿与校对」选择「双模型复核」。</p>
 <h3>不同步模型</h3>
-<p>插件启用时会把 <code>/plugins/siyuan-voice-notes/offline/**</code> 加入思源云同步排除列表。可以在「版本与模型」点「检查并修复模型同步排除」。各台设备需要分别安装模型。录音和正文仍可按工作空间原有设置同步，第三方网盘需自行排除模型目录。</p>
-<h2>🕰️ 版本记录</h2>
-<table>
-<thead>
-<tr>
-<th>版本</th>
-<th>主要更新</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.5">0.9.5</a></td>
-<td>开启正文同步后，在笔记里按快捷键就能暂停和继续。小窗可调速、前后跳 5 秒，点录音名就回到语音块。</td>
-</tr>
-<tr>
-<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.4">0.9.4</a></td>
-<td>导入时可新建分类，旧录音也能补分类。搜索文件名便能跳回原笔记。改进手机选文件、识别音轨和读取录音时长的方式。</td>
-</tr>
-<tr>
-<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.3">0.9.3</a></td>
-<td>点音轨直接切换发言人，按人隐藏转写。新增会前试音、分轨回放、复读、录音库、笔记模板和完整备份。Mac 桌面端改用纯音频采集。</td>
-</tr>
-<tr>
-<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.2">0.9.2</a></td>
-<td>录音和回放波形换成圆角柱条，静音处只留基线。可边转写边校对，保存声纹供下一次会议使用。</td>
-</tr>
-<tr>
-<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.1">0.9.1</a></td>
-<td>可直接删除波形选段或带时间的语句，用 Ctrl+Z 或 ⌘Z 逐次撤销。</td>
-</tr>
-<tr>
-<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.9.0">0.9.0</a></td>
-<td>支持录制系统声音和麦克风，回听前先画整条波形。加入选段重转和自动区分发言人的快捷入口。</td>
-</tr>
-<tr>
-<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.6">0.8.6</a></td>
-<td>修复 GitHub 和思源集市里的动图显示。</td>
-</tr>
-<tr>
-<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.5">0.8.5</a></td>
-<td>新增声波图标，常用标记放到外面，其余操作分组收进菜单。</td>
-</tr>
-<tr>
-<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.4">0.8.4</a></td>
-<td>支持按比例缩放和多段裁剪，已有引用随剪辑后的时间定位。</td>
-</tr>
-<tr>
-<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.3">0.8.3</a></td>
-<td>Full 和 Lite 分开发布。模型目录可排除在思源云同步之外。</td>
-</tr>
-<tr>
-<td><a href="https://github.com/jiangeeeeee/siyuan-voice-notes/releases/tag/v0.8.2">0.8.2</a></td>
-<td>改进发言人区分，支持在音轨上右键更正或删除一段发言人标注。</td>
-</tr>
-</tbody>
-</table></body></html>
+<p>插件启用时会把 <code>/plugins/siyuan-voice-notes/offline/**</code> 加入思源云同步排除列表。可以在「版本与模型」点「检查并修复模型同步排除」。各台设备需要分别安装模型。录音和正文仍可按工作空间原有设置同步，第三方网盘需自行排除模型目录。</p></body></html>

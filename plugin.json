@@ -2,7 +2,7 @@
   "name": "siyuan-voice-notes",
   "author": "Voice Notes contributors",
   "url": "https://github.com/jiangeeeeee/siyuan-voice-notes",
-  "version": "0.9.5",
+  "version": "0.9.6",
   "minAppVersion": "3.8.9",
   "backends": [
     "all"
@@ -16,15 +16,18 @@
   ],
   "displayName": {
     "default": "SiYuan Voice Notes Full",
+    "zh_CN": "思源语音 Full",
     "zh-CN": "思源语音 Full"
   },
   "description": {
-    "default": "Pause and resume while typing with a shortcut. Use the floating player to change speed, skip five seconds or return to the audio block. Full includes offline transcription and speaker recognition.",
-    "zh-CN": "边听边写，语音块早就翻到上面去了。打开「同步正文笔记与音频」，按快捷键就能暂停。右下角的小窗还能调倍速、前后跳 5 秒，点录音名就回到原处。"
+    "default": "Record and transcribe audio offline, identify speakers and follow the transcript in SiYuan. Save terms and preview corrections before applying them.",
+    "zh-CN": "点顶栏的声波图标录音或导入音频。完整版自带离线转写和发言人识别模型，逐字稿里的专业词可以存进词库。",
+    "zh_CN": "点顶栏的声波图标录音或导入音频。完整版自带离线转写和发言人识别模型，逐字稿里的专业词可以存进词库。"
   },
   "readme": {
     "default": "README.md",
-    "zh-CN": "README_zh_CN.md"
+    "zh-CN": "README_zh_CN.md",
+    "zh_CN": "README_zh_CN.md"
   },
   "keywords": [
     "audio",

@@ -8,7 +8,9 @@
 
 ## 手动安装
 
-1. 下载 [Full 0.9.5 的 package.zip](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.5/package.zip)。
+完整版约 206 MiB，超过了思源 3.9.0「安装本地包」的 [128 MiB 上限](https://github.com/siyuan-note/siyuan/blob/v3.9.0/kernel/bazaar/local.go#L23-L27)。请在集市里直接安装，或按下面的步骤解压。更新时请保留已经装好的扩展模型。
+
+1. 下载 [Full 0.9.6 的 package.zip](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.6/package.zip)。
 2. 结束当前录音并退出思源，将包内容解压到工作空间 `data/plugins/siyuan-voice-notes`，让 `plugin.json` 直接位于此目录。
 3. 启动思源并启用插件。不要删除 `data/assets`、正文文档或 `data/storage/petal` 中的数据。
 
@@ -22,7 +24,11 @@
 
 切换只影响你选择的块，不会扫描或批量改写全部笔记。单条录音的词库随语音数据保留。跨设备同时编辑同一个块时，请先完成同步再切换。
 
-## 试用同步小窗
+## 使用专业词库
+
+在语音块的「更多操作 → 逐字稿与校对」里打开全局或本条录音的词库。词汇用于校对时选词，纠错规则会列出替换预览。只有确认后才改动文字。导入 TXT 时每行写一个词。转移完整词库请用 JSON。
+
+## 使用同步小窗
 
 点开一篇有录音的笔记，在语音块上勾选「同步正文笔记与音频」，点「播放」。在正文里按一次 ⌥ + Shift + 空格（Mac）或 Alt + Shift + 空格（Windows、Linux）即可暂停，再按一次继续。组合键在当前思源窗口内生效。手机上直接点右下角的播放键。
 
