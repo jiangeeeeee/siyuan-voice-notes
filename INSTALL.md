@@ -2,6 +2,8 @@
 
 需要思源 3.8.9 或更新版本。先备份工作空间，再安装或更新插件。
 
+另外安装过 Paraformer 或 Windows 双模型扩展的朋友，更新前请把工作空间里的 data/plugins/siyuan-voice-notes/offline 备份到插件目录外。集市更新可能替换这个目录，更新后按安装说明补回另装的模型和运行库即可。只用自带模型可以直接更新。
+
 ## 从集市安装
 
 在思源的插件集市中选择“思源语音 Full”。也可以从本页的版本下载链接手动安装。
@@ -10,7 +12,7 @@
 
 完整版约 206 MiB，超过了思源 3.9.0「安装本地包」的 [128 MiB 上限](https://github.com/siyuan-note/siyuan/blob/v3.9.0/kernel/bazaar/local.go#L23-L27)。请在集市里直接安装，或按下面的步骤解压。更新时请保留已经装好的扩展模型。
 
-1. 下载 [Full 0.9.6 的 package.zip](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.6/package.zip)。
+1. 下载 [Full 0.9.7 的 package.zip](https://github.com/jiangeeeeee/siyuan-voice-notes/releases/download/v0.9.7/package.zip)。
 2. 结束当前录音并退出思源，将包内容解压到工作空间 `data/plugins/siyuan-voice-notes`，让 `plugin.json` 直接位于此目录。
 3. 启动思源并启用插件。不要删除 `data/assets`、正文文档或 `data/storage/petal` 中的数据。
 
